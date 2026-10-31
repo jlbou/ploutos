@@ -16,7 +16,11 @@ fue con prisa. **Ahora se trabaja como en Ebisu, en este orden y sin saltarse pa
 0. **Inventario y limpieza** (`docs/inventario-1510.md`): que se queda, que se reaprovecha, que se descarta.
 1. **Decisiones de fondo: HECHO el 15/10** (`docs/decisiones/01` a `09`) y **PRD v3 aprobado**
    (`docs/prd-ploutos-v3.md`): ganar a BTC en euros, escalable a 10.000 €, BTC/EUR y ETH/EUR, la IA de freno, 17 reglas.
-2. **Estudio (EN CURSO):** criterio **aprobado y congelado el 15/10** (`docs/plan-estudio-paso-2.md`, etiqueta
+2. **Estudio (CERRADO el 31/10/2026, sin candidata):** `calcular_v5.py` dio 0,0181 % por lado (`resultados/v5.json`);
+   `estudio.py explorar` (`resultados/exploracion.json`): H1, H2, H3, H1v y H2v **no pasan el liston** (anual +12,5 % a
+   +17,7 %, caida 27-34 %; BTC mantenido +25,4 % con caida 73,6 %; PBO 0,64). **No se ejecuta `limpia`** (sin candidata).
+   `ploutos-libros.timer` desactivado el 31/10. Siguiente paso: el propietario replantea el enfoque (nada decidido).
+   Criterio original: **aprobado y congelado el 15/10** (`docs/plan-estudio-paso-2.md`, etiqueta
    `criterio-paso2`): Bitstamp en euros, H1 medias / H2 Donchian / H3 momento (+ capa de volatilidad), N = 40, liston
    en dos etapas. **V5 recogiendo libros de ordenes hasta el 30/10** (`ploutos-libros.timer`, juez `check_libros.py`);
    **El simulador, HECHO el 16/10** (`docs/estudios/paso2/sim/`, `estudio.py`; validacion con datos reales:
