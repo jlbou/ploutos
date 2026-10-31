@@ -8,7 +8,7 @@
 y la historia honesta de buscarle una estrategia que gane.**
 
 ![Python 3.12](https://img.shields.io/badge/python-3.12-1F5E7A?logo=python&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-1681%20en%20verde-2E7D32)
+![Tests](https://img.shields.io/badge/tests-1768%20en%20verde-2E7D32)
 ![Mutación](https://img.shields.io/badge/mutaci%C3%B3n-16%2F16-2E7D32)
 ![Exchange](https://img.shields.io/badge/exchange-OKX%20EU%20%28spot%29-1F5E7A)
 ![Dinero real](https://img.shields.io/badge/dinero%20real-no-B26A00)
