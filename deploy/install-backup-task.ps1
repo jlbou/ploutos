@@ -63,9 +63,11 @@ if (-not (Test-Path $script)) {
     exit 1
 }
 
+# Con powershell.exe a secas, la tarea (que corre en tu sesion) abre una ventana de terminal cada hora.
+# conhost.exe --headless ejecuta lo mismo sin consola visible (probado en Windows 11 10.0.26300).
 $action = New-ScheduledTaskAction `
-    -Execute 'powershell.exe' `
-    -Argument "-NoProfile -NonInteractive -ExecutionPolicy Bypass -File `"$script`" -Target $Target -SoloSiFalta -Desde $At" `
+    -Execute 'conhost.exe' `
+    -Argument "--headless powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File `"$script`" -Target $Target -SoloSiFalta -Desde $At" `
     -WorkingDirectory $repo
 
 $usuario = "$env:USERDOMAIN\$env:USERNAME"
